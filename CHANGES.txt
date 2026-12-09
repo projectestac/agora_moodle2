@@ -4,6 +4,30 @@ More information on each of the fixes can be found in the project
 development home at https://github.com/projectestac/agora_moodle2
 
 
+Changes 26.12.10
+---------------------------------------------------------------------------------------
+- Upgraded Moodle to version 4.5.17
+- Updated langpacks
+- c4l: Upgraded tiny plugin
+- cloze: Upgraded atto plugin
+- cloze: Upgraded tiny plugin
+- fontcolor: Upgraded tiny plugin
+- Wiris: Upgraded tiny plugin
+- Wiris: Updated filter
+- completion_progress: Upgraded block
+- OAuth: Upgraded local plugin
+- local_agora: Updated cache definitions for Moodle 4.5.17
+- geogebra: Upgraded question type
+- coderunner: Upgraded question behaviour
+- attendance: Upgraded module
+- board: Upgraded module
+- choicegroup: Upgraded module
+- hotpot: Upgraded module
+- journal: Upgraded module
+- questionnaire: Upgraded module
+- Boost Union: Upgraded theme
+
+
 Changes 26.11.16
 ---------------------------------------------------------------------------------------
 - Upgraded Moodle to version 4.5.16
